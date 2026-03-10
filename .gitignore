@@ -1,0 +1,20 @@
+# Python / Environment
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Data / Scraping Results
+*.csv
+*.json
+*.sqlite
+data/
+output/
+downloads/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
